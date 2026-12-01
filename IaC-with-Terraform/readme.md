@@ -120,8 +120,33 @@ In the Google Cloud console, from the Navigation menu, navigate to VPC network. 
 
 ![Terraform Created](images/02TerraformNetwork.png)
 
+##  Task 3. Change the Infraestructure.
+
+In the previous section, you created basic infrastructure with Terraform: a **VPC network**. In this section, **you're going to modify your configuration**, and see how Terraform handles change.
+
+Infrastructure is continuously evolving, and Terraform was built to help manage and enact that change. As you change Terraform configurations, Terraform builds an execution plan that only modifies what is necessary to reach your desired state.
+
+By using Terraform to change infrastructure, you can version control not only your configurations but also your state so you can see how the infrastructure evolves over time.
 
 **3.5**)
 
+```text
+resource "google_compute_instance" "vm_instance" {
+  name         = "terraform-instance"
+  machine_type = "e2-micro"
+
+  boot_disk {
+    initialize_params {
+      image = "debian-cloud/debian-12"
+    }
+  }
+
+  network_interface {
+    network = google_compute_network.vpc_network.name
+    access_config {
+    }
+  }
+}
+```
 
 
