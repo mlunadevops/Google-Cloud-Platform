@@ -169,7 +169,7 @@ terraform apply
 
 ##  Task 4. Destructive Changes.
 
-**A destructive change:** is a change that requires the provider to replace the existing resource rather than updating it. This usually happens because the cloud provider doesn't support updating the resource in the way described by your configuration
+**A destructive change:** is a change that requires the provider to replace the existing resource rather than updating it. This usually happens because the cloud provider doesn't support updating the resource in the way described by your configuration. **En este punto esta cambiando la imagen que utilizara la VM  image = "cos-cloud/cos-stable"** anteriormente teniamos  **image = "debian-cloud/debian-12"**.
 
 
 ```text
