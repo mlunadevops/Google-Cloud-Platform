@@ -57,7 +57,7 @@ terraform --version
 ```text
 touch main.tf
 ```
-**1.2)** In the Editor, add the following content to the **main.tf file**.The Network name will be  **name = "terraform-network".** 
+**1.2)** In the Editor, add the following content to the **main.tf file**.The PVC Network name will be  **name = "terraform-network".** 
 
 ```text
 terraform {
