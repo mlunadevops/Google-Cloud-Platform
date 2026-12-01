@@ -105,6 +105,8 @@ terraform init
 terraform apply
 ```
 
+![Terraform Apply](images/02Terraformapply.png)
+
 The output has a + next to resource "google_compute_network" "vpc_network", meaning that Terraform will create this resource.
 
 **If the plan was created successfully, Terraform will now pause and wait for approval before proceeding. If anything in the plan seems incorrect or dangerous, it is safe to abort here with no changes made to your infrastructure.**
