@@ -236,6 +236,50 @@ Mejor se agrega la linea de la siguiente manera:
 sed -i '/resource "google_compute_instance" "vm_instance"/i resource "google_compute_address" "vm_static_ip" {\n  name = "terraform-static-ip"\n}\n' main.tf
 ```
 
+Quedando el main.tf
+
+```text
+terraform {
+  required_providers {
+    google = {
+      source = "hashicorp/google"
+      version = "3.5.0"
+    }
+  }
+}
+
+provider "google" {
+
+  project = "qwiklabs-gcp-03-a9f0cca790d4"
+  region  = "us-west1"
+  zone    = "us-west1-b"
+}
+
+resource "google_compute_network" "vpc_network" {
+  name = "terraform-network"
+}
+resource "google_compute_address" "vm_static_ip" {
+  name = "terraform-static-ip"
+}
+
+resource "google_compute_instance" "vm_instance" {
+  name         = "terraform-instance"
+  machine_type = "e2-micro"
+  tags         = ["web", "dev"] # Add this line
+  boot_disk {
+    initialize_params {
+     image = "cos-cloud/cos-stable"
+    }
+  }
+
+  network_interface {
+    network = google_compute_network.vpc_network.name
+    access_config {
+    }
+  }
+}
+```
+
 **5.1)** Terraform plan:
 
 Unlike terraform apply, the plan command will only show what would be changed, and never actually apply the changes directly. Notice that the only change you have made so far is to add a static IP. Next, you need to attach the IP address to your instance.
