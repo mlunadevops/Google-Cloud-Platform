@@ -71,9 +71,9 @@ terraform {
 
 provider "google" {
 
-  project = "PROJECT ID"
-  region  = "REGION"
-  zone    = "ZONE"
+  project = "qwiklabs-gcp-03-a9f0cca790d4"
+  region  = "us-west1"
+  zone    = "us-west1-b"
 }
 
 resource "google_compute_network" "vpc_network" {
