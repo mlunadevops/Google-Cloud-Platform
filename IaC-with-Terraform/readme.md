@@ -124,7 +124,7 @@ Infrastructure is continuously evolving, and Terraform was built to help manage 
 
 By using Terraform to change infrastructure, you can version control not only your configurations but also your state so you can see how the infrastructure evolves over time.
 
-**3.5**)
+**3.5**) In the Editor, add a compute instance resource to **main.tf**:
 
 ```text
 resource "google_compute_instance" "vm_instance" {
@@ -163,4 +163,6 @@ resource "google_compute_instance" "vm_instance" {
 }
 ```
 
-
+```text
+terraform apply
+```
