@@ -11,6 +11,8 @@
 
 ## 1. Introduction and Theoretical Framework
 
+**Recurso:** Cualquier componente o entidad de infraestructura que deseas crear, actualizar o eliminar mediante código (como VM, redes, bases de datos, buckets de almacenamiento o registros DNS). 
+
 **Iac:** is the process of **managing infrastructure in a file or files** rather than manually configuring resources in a user interface. **A resource** in this instance is any piece of infrastructure in a given environment, such as a VM, security group, network interface, etc.
 
 **Scope** - Confirm what resources need to be created for a given project.
