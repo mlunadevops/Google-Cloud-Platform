@@ -215,7 +215,7 @@ Run the following command to recreate your network and instance:
 ```text
 terraform apply
 ```
-Assign an static IP address:
+## Assign an static IP address:
 
 **5.2)**  Add the following to your **main.tf** configuration file to assign a static IP to the VM instance:
 
@@ -246,4 +246,10 @@ terraform plan
 
 ```text
 terraform plan -out static_ip
+```
+
+**5.3)**  Run terraform apply "static_ip" to see how Terraform plans to apply this change:
+
+```text
+terraform apply "static_ip"
 ```
