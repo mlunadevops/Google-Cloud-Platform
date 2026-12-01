@@ -304,3 +304,12 @@ resource "google_compute_instance" "another_instance" {
 }
 ```
 
+You may wonder where in your configuration these resources should go. **The order that resources are defined in a terraform configuration file has no effect on how Terraform applies your changes**. Organize your configuration files in a way that makes the most sense for you and your team.
+
+**6.2)** Now run terraform plan and terraform apply to see these changes in action:
+
+```text
+terraform plan
+terraform apply
+```
+
