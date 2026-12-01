@@ -52,12 +52,12 @@ terraform --version
 
 ##  Task 1. Build infrastructure
 
-**3.2) Create the main.tf file**
+**1.1) Create the main.tf file**
 
 ```text
 touch main.tf
 ```
-**3.3) In the Editor, add the following content to the main.tf file.**
+**1.2) In the Editor, add the following content to the main.tf file.**
 
 ```text
 terraform {
@@ -90,7 +90,7 @@ You can also assign a version to each provider defined in the required_providers
 
 ##  Task 2. Initialization.
 
-**3.4**) In the Cloud Shell terminal (click Open Terminal if needed), initialize your new Terraform configuration:
+**2.1**) In the Cloud Shell terminal (click Open Terminal if needed), initialize your new Terraform configuration:
 
 ```text
 terraform init
@@ -99,7 +99,7 @@ terraform init
 ##  Creating resources.
 
 
-**3.4**) In the Cloud Shell terminal (click Open Terminal if needed), initialize your new Terraform configuration:
+**2.2**) In the Cloud Shell terminal (click Open Terminal if needed), initialize your new Terraform configuration:
 
 ```text
 terraform apply
@@ -127,7 +127,7 @@ Infrastructure is continuously evolving, and Terraform was built to help manage 
 
 By using Terraform to change infrastructure, you can version control not only your configurations but also your state so you can see how the infrastructure evolves over time.
 
-**3.5**) In the Editor, add a compute instance resource to **main.tf**:
+**3.1**) In the Editor, add a compute instance resource to **main.tf**:
 
 ```text
 resource "google_compute_instance" "vm_instance" {
@@ -147,13 +147,13 @@ resource "google_compute_instance" "vm_instance" {
   }
 }
 ```
-**3.6**) Now run terraform apply to create the compute instance:
+**3.2**) Now run terraform apply to create the compute instance:
 
 ```text
 terraform apply
 ```
 
-**3.6**) Changing resources, In addition to creating resources, Terraform can also make changes to those resources.
+**3.3**) Changing resources, In addition to creating resources, Terraform can also make changes to those resources.
 
 Add a tags argument to your vm_instance resource in the main.tf file so that it looks lik
 
