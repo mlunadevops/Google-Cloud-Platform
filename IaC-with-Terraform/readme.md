@@ -112,10 +112,16 @@ The output has a + next to resource "google_compute_network" "vpc_network", mean
 
 Executing the plan takes a few minutes since Terraform waits for the network to be created successfully:
 
-![BGP WEIGTH](images/01TFapply.png)
+![Terraform Apply](images/01TFapply.png)
+
+After this, **Terraform is all done!** You can go to the Cloud console to see the network you have provisioned.
+
+In the Google Cloud console, from the Navigation menu, navigate to VPC network. You should see the terraform-network has been provisioned
+
+![Terraform Created](images/01TFapply.png)
 
 
-
+**3.5**)
 
 
 
