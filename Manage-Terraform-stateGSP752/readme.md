@@ -82,4 +82,14 @@ resource "google_storage_bucket" "test-bucket-for-state" {
 }
 ```
 
+**3.5)** Add a local backend to your **main.tf** file:
 
+This references a terraform.tfstate file in the **terraform/state** directory. To specify a different file path, change the path variable.
+
+```text
+terraform {
+  backend "local" {
+    path = "terraform/state/terraform.tfstate"
+  }
+}
+```
