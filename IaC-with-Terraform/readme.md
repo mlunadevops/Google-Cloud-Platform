@@ -1,1 +1,121 @@
+# TECHNICAL LOG & AUTOMATION ENGINEERING GUIDE
+
+## Infrastructure as Code with Terraform (GSP750)
+**CCNP Miguelangel Luna**
+
+---
+
+## CONTENIDOS:
+
+| Case | Title | Description |
+| :--- | :--- | :--- |
+| **01** | [Claude & n8n AI Agents](./case-01-Google-Auth/) | Agentes Claude . |
+
+[Google](https://www.google.com)
+
+## 1. Introduction and Theoretical Framework
+
+**Iac:** is the process of **managing infrastructure in a file or files** rather than manually configuring resources in a user interface. **A resource** in this instance is any piece of infrastructure in a given environment, such as a VM, security group, network interface, etc.
+
+**Scope** - Confirm what resources need to be created for a given project.
+**Author** - Create the configuration file in HCL based on the **scoped parameters**.
+**Initialize** - **Run terraform init** in the project directory with the configuration files. This downloads the correct provider plug-ins for the project.
+**Plan & Apply** - Run terraform plan to verify creation process and then **terraform apply** to create real resources as well as the state file that compares future changes in your configuration files to what actually exists in your deployment environment.
+
+## 2. Topology and BGP Neighbor Establishment
+
+![BGP WEIGTH](images/01Topologia.jpg)
+
+## 3. IMPLEMENTATION:
+
+## Install Terraform
+
+**Parts 1 and 2:** Create a Python virtual environment (venv).
+We are going to create an "isolated space" to install pyATS without affecting the VM's base system.
+
+**3.1) Install Terraform:**
+
+```text
+cat <<'EOF' > ~/.customize_environment
+# Set up HashiCorp repository and install Terraform
+wget -O - https://apt.releases.hashicorp.com/gpg | sudo gpg --dearmor -o /usr/share/keyrings/hashicorp-archive-keyring.gpg
+echo "deb [arch=$(dpkg --print-architecture) signed-by=/usr/share/keyrings/hashicorp-archive-keyring.gpg] https://apt.releases.hashicorp.com $(grep -oP '(?<=UBUNTU_CODENAME=).*' /etc/os-release || lsb_release -cs) main" | sudo tee /etc/apt/sources.list.d/hashicorp.list
+sudo apt update && sudo apt install -y terraform
+EOF
+bash ~/.customize_environment
+```
+
+**3.2) To verify that Terraform has been installed correctly, run:**
+
+```text
+terraform --version
+```
+
+##  Task 1. Build infrastructure
+
+**3.2) Create the main.tf file**
+
+```text
+touch main.tf
+```
+**3.3) In the Editor, add the following content to the main.tf file.**
+
+```text
+terraform {
+  required_providers {
+    google = {
+      source = "hashicorp/google"
+      version = "3.5.0"
+    }
+  }
+}
+
+provider "google" {
+
+  project = "PROJECT ID"
+  region  = "REGION"
+  zone    = "ZONE"
+}
+
+resource "google_compute_network" "vpc_network" {
+  name = "terraform-network"
+}
+```
+
+**The terraform {} block** is required so Terraform knows **which provider to download from the Terraform Registry**. In the configuration above, **the google provider's** source is defined as hashicorp/google which is shorthand for **registry.terraform.io/hashicorp/google.**
+
+You can also assign a version to each provider defined in the required_providers block. **The version argument is optional, but recommended**. It is used to constrain the provider to a specific version or a range of versions in order to prevent downloading a new provider that may possibly contain breaking changes. If the version isn't specified, Terraform automatically downloads the most recent provider during initialization.
+
+
+**Providers:** The **provider block** is used to configure the named provider, in this case google. A provider is responsible for creating and managing resources. **Multiple provider blocks can exist if a Terraform configuration manages resources from different providers.**
+
+##  Task 2. Initialization.
+
+**3.4**) In the Cloud Shell terminal (click Open Terminal if needed), initialize your new Terraform configuration:
+
+```text
+terraform init
+```
+
+##  Creating resources.
+
+
+**3.4**) In the Cloud Shell terminal (click Open Terminal if needed), initialize your new Terraform configuration:
+
+```text
+terraform apply
+```
+
+The output has a + next to resource "google_compute_network" "vpc_network", meaning that Terraform will create this resource.
+
+**If the plan was created successfully, Terraform will now pause and wait for approval before proceeding. If anything in the plan seems incorrect or dangerous, it is safe to abort here with no changes made to your infrastructure.**
+
+Executing the plan takes a few minutes since Terraform waits for the network to be created successfully:
+
+![BGP WEIGTH](images/01TFapply.png)
+
+
+
+
+
 
