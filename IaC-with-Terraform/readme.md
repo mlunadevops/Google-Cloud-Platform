@@ -200,3 +200,18 @@ terraform destroy
 
 **The - prefix indicates** that the instance and the network will be destroyed. As with apply, Terraform shows its execution plan and waits for approval before making any changes.
 
+##  Task 5. Create resource dependencies.
+
+In this section, you learn more about resource dependencies and how to use resource parameters to share information about one resource with other resources.
+
+Real-world infrastructure has a diverse set of resources and resource types. Terraform configurations can contain multiple resources, multiple resource types, and these types can even span multiple providers.
+
+In this section, you are shown a basic example of how to configure multiple resources and how to use resource attributes to configure other resources.
+
+Run the following command to recreate your network and instance:
+
+**5.1)**
+
+```text
+terraform apply
+```
