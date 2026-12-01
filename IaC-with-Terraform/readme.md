@@ -118,7 +118,7 @@ After this, **Terraform is all done!** You can go to the Cloud console to see th
 
 In the Google Cloud console, from the Navigation menu, navigate to VPC network. You should see the terraform-network has been provisioned
 
-![Terraform Created](images/01TFapply.png)
+![Terraform Created](images/02TerraformNetwork.png)
 
 
 **3.5**)
