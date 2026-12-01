@@ -17,8 +17,9 @@
 
 **Purpose of Terraform state:** State is a necessary requirement for Terraform to function. People sometimes ask whether Terraform can work without state or not use state and just inspect cloud resources on every run. In the scenarios where Terraform may be able to get away without state, doing so would require shifting massive amounts of complexity from one place (state) to another place (the replacement concept). This section explains why Terraform state is required.
 
+**Metadata:** to tracking the mappings between resources and remote objects, Terraform must also track metadata such as resource dependencies. Terraform mantiene la informacion de dependencias entre recursos, cuando se va a destruir un recurso el entiende que debe destruir primero para evitar inconsistencias, para esto mantiene la copia mas reciente del estado de la infraestructura.
 
-**pyATS =** The infrastructure for organizing, running, and reporting automated network tests in a professional way.
+**Sincronizacion:** 
 
 ## 2. Topology and BGP Neighbor Establishment
 
