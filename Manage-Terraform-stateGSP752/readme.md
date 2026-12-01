@@ -44,27 +44,42 @@ EOF
 bash ~/.customize_environment
 ```
 
-**3.2) To verify that Terraform has been installed correctly, run::**
+**3.2) To verify that Terraform has been installed correctly, run::** A backend in Terraform determines how state is loaded and how an operation such as apply is executed. This abstraction enables non-local file state storage, remote execution, etc
 
 ```text
 terraform --version
 ```
 
-**Part 3:** Use the pyATS Testing Library
+## Task 1. Work with backends
 
-**3.1) Install pyATS**
+**3.3)** define dónde se almacena el archivo de estado **(terraform.tfstate)** y cómo Terraform lee, escribe y bloquea ese estado durante sus operaciones. **Cada configuración de Terraform usa un único backend**; si no indicas ninguno, emplea por defecto el backend local, que guarda el estado en tu disco
 
-Inside the virtual environment (make sure you see (csr1kv) in your terminal), run:
+Tipos comunes de backend
+
+• **Local:** guarda terraform.tfstate en el directorio local. Es útil para pruebas individuales, pero no para equipos ni producción.
+• **Remoto (nube y plataformas):** almacena el estado en servicios como Amazon S3, Azure Blob Storage, Google Cloud Storage o Terraform Cloud. Para equipos y producción, se recomienda un backend remoto con cifrado, control de versiones y bloqueo de estado
+
+Add a local backend:
 
 ```text
-pip3 install pyats[full]
+touch main.tf
 ```
 
-
-**3.2) Verify the installation**
+**3.4)** Copy the following Cloud Storage bucket resource code into your main.tf configuration file.
 
 Verify that it was installed correctly by running:
 
 ```text
-pyats --help
+provider "google" {
+  project     = "# REPLACE WITH YOUR PROJECT ID"
+  region      = "REGION"
+}
+
+resource "google_storage_bucket" "test-bucket-for-state" {
+  name        = "# REPLACE WITH YOUR PROJECT ID"
+  location    = "US"
+  uniform_bucket_level_access = true
+}
 ```
+
+
