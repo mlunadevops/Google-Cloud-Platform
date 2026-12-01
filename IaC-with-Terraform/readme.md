@@ -129,7 +129,7 @@ Infrastructure is continuously evolving, and Terraform was built to help manage 
 
 By using Terraform to change infrastructure, you can version control not only your configurations but also your state so you can see how the infrastructure evolves over time.
 
-**3.1**) In the Editor, add a compute instance resource to **main.tf**:
+**3.1**) In the Editor, add a compute instance resource to **main.tf**, in this step we will create an instance called **name  = "terraform-instance"** with it`s feactures.
 
 ```text
 resource "google_compute_instance" "vm_instance" {
