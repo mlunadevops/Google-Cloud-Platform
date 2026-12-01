@@ -105,7 +105,7 @@ terraform init
 terraform apply
 ```
 
-![Terraform Apply](images/02Terraformapply.png)
+![Terraform Apply](images/02Terraformapply2.png)
 
 The output has a + next to resource "google_compute_network" "vpc_network", meaning that Terraform will create this resource.
 
