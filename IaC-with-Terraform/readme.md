@@ -57,7 +57,7 @@ terraform --version
 ```text
 touch main.tf
 ```
-**1.2) In the Editor, add the following content to the main.tf file.**
+**1.2)** In the Editor, add the following content to the **main.tf file**.The Network name will be  **name = "terraform-network".** 
 
 ```text
 terraform {
@@ -117,9 +117,9 @@ Executing the plan takes a few minutes since Terraform waits for the network to 
 
 After this, **Terraform is all done!** You can go to the Cloud console to see the network you have provisioned.
 
-In the Google Cloud console, from the Navigation menu, navigate to VPC network. You should see the terraform-network has been provisioned
+In the Google Cloud console, from the Navigation menu, navigate to VPC network. You should see the The Network name **name = "terraform-network".**  has been provisioned, as configured in the **main.tf**.
 
-![Terraform Created](images/02TerraformNetwork.png)
+![Terraform Created](images/03Terraformnetwork.png)
 
 ##  Task 3. Change the Infraestructure.
 
