@@ -155,6 +155,9 @@ resource "google_compute_instance" "vm_instance" {
 terraform apply
 ```
 
+![Terraform Created instance](images/04Terraformcreateinstance.png)
+
+
 **3.3**) Changing resources, In addition to creating resources, Terraform can also make changes to those resources.
 
 Add a tags argument to your vm_instance resource in the main.tf file so that it looks lik
