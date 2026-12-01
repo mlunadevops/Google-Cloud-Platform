@@ -86,6 +86,16 @@ resource "google_storage_bucket" "test-bucket-for-state" {
 
 This references a terraform.tfstate file in the **terraform/state** directory. To specify a different file path, change the path variable.
 
+Terraform must initialize any configured backend before use. To do this, **you must run terraform init**. The **terraform init command** should be run by any member of your team on any Terraform configuration as a first step. It is safe to execute multiple times and performs all the setup actions required for a Terraform environment, including initializing the backend.
+
+The init command must be called:
+
+On any new environment that configures a backend
+On any change of the backend configuration (including type of backend)
+On removing backend configuration completely
+
+You don't need to remember these exact cases. Terraform will detect when initialization is required and present an error message in that situation. Terraform doesn't auto-initialize because it might require additional information from the user or perform state migrations, etc.
+
 ```text
 terraform {
   backend "local" {
@@ -93,3 +103,27 @@ terraform {
   }
 }
 ```
+
+**3.6)** On the Cloud Shell toolbar, click Open Terminal, then run the following command to initialize Terraform:
+
+```text
+terraform init
+```
+
+**3.7)** Run the following command to apply the changes and enter yes at the prompt to confirm:
+
+```text
+terraform apply
+```
+
+**3.8)** Run the following command to examine your state file:
+
+```text
+terraform show
+```
+
+## Add a Cloud Storage backend
+
+**A Cloud Storage backend:** stores the state as an object in a configurable prefix in a given bucket on Cloud Storage. This backend also supports state locking. This locks your state for all operations that could write state. This prevents others from acquiring the lock and potentially corrupting your state.
+
+State locking happens automatically on all operations that could write state. You won't see any message that it is happening. If state locking fails, Terraform does not continue. You can disable state locking for most commands with the -lock flag, but this is not recommended.
