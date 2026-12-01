@@ -19,7 +19,9 @@
 
 **Metadata:** to tracking the mappings between resources and remote objects, Terraform must also track metadata such as resource dependencies. Terraform mantiene la informacion de dependencias entre recursos, cuando se va a destruir un recurso el entiende que debe destruir primero para evitar inconsistencias, para esto mantiene la copia mas reciente del estado de la infraestructura.
 
-**Sincronizacion:** 
+**Sincronizacion:** Terraform guarda el estado de la infraestructura en un archivo en directorio de trabajo, cuando un equipo de DEVOPS hace cambios en infraestructura debe tener acceso al mismo archivo de de la infraestructura.
+
+**State Looking:** Cuando Terraform esta escribiendo cambios coloca un bloque para evitar inconsistencias de escrituras con otros devops.
 
 ## 2. Topology and BGP Neighbor Establishment
 
