@@ -15,6 +15,9 @@
 
 ## 1. Introduction and Theoretical Framework
 
+**Purpose of Terraform state:** State is a necessary requirement for Terraform to function. People sometimes ask whether Terraform can work without state or not use state and just inspect cloud resources on every run. In the scenarios where Terraform may be able to get away without state, doing so would require shifting massive amounts of complexity from one place (state) to another place (the replacement concept). This section explains why Terraform state is required.
+
+
 **pyATS =** The infrastructure for organizing, running, and reporting automated network tests in a professional way.
 
 ## 2. Topology and BGP Neighbor Establishment
