@@ -166,3 +166,17 @@ resource "google_compute_instance" "vm_instance" {
 ```text
 terraform apply
 ```
+
+##  Task 4. Destructive Changes.
+
+**A destructive change:** is a change that requires the provider to replace the existing resource rather than updating it. This usually happens because the cloud provider doesn't support updating the resource in the way described by your configuration
+
+
+```text
+  boot_disk {
+    initialize_params {
+      image = "cos-cloud/cos-stable"
+    }
+  }
+```
+
