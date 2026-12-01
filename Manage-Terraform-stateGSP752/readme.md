@@ -23,25 +23,31 @@
 
 **State Looking:** Cuando Terraform esta escribiendo cambios coloca un bloque para evitar inconsistencias de escrituras con otros devops.
 
+**Workspace:** Each Terraform configuration has an associated backend that defines how operations are executed and where persistent data such as the Terraform state is stored
+
 ## 2. Topology and BGP Neighbor Establishment
 
 ![BGP WEIGTH](images/01Topologia.jpg)
 
 ## 3. IMPLEMENTATION:
 
-**Parts 1 and 2:** Create a Python virtual environment (venv).
-We are going to create an "isolated space" to install pyATS without affecting the VM's base system.
 
-**1.1) Create the working folder and enter it::**
+**3.1) Install Terraform::**
 
 ```text
-python3 -m venv csr1kv
+cat <<'EOF' > ~/.customize_environment
+# Set up HashiCorp repository and install Terraform
+wget -O - https://apt.releases.hashicorp.com/gpg | sudo gpg --dearmor -o /usr/share/keyrings/hashicorp-archive-keyring.gpg
+echo "deb [arch=$(dpkg --print-architecture) signed-by=/usr/share/keyrings/hashicorp-archive-keyring.gpg] https://apt.releases.hashicorp.com $(grep -oP '(?<=UBUNTU_CODENAME=).*' /etc/os-release || lsb_release -cs) main" | sudo tee /etc/apt/sources.list.d/hashicorp.list
+sudo apt update && sudo apt install -y terraform
+EOF
+bash ~/.customize_environment
 ```
 
-**1.2) Enter the virtual environment:**
+**3.2) To verify that Terraform has been installed correctly, run::**
 
 ```text
-cd csr1kv
+terraform --version
 ```
 
 **Part 3:** Use the pyATS Testing Library
