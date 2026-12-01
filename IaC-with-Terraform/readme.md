@@ -341,8 +341,31 @@ This adds a provisioner block within the resource block. Multiple provisioner bl
 
 This also shows a more complex example of string interpolation than you've seen before. Each VM instance can have multiple network interfaces, so refer to the first one with network_interface[0], count starting from 0, as most programming languages do. Each network interface can have multiple access_config blocks as well, so once again you specify the first one.
 
-Run terraform apply:
+
+**7.1)**Run terraform apply:
 
 ```text
 terraform apply
 ```
+
+At this point, the output may be confusing at first.
+
+Terraform found nothing to do - and if you check, you'll find that there's no ip_address.txt file on your local machine.
+
+Terraform treats provisioners differently from other arguments. Provisioners only run when a resource is created, but adding a provisioner does not force that resource to be destroyed and recreated.
+
+Use terraform taint to tell Terraform to recreate the instance:
+
+```text
+terraform taint google_compute_instance.vm_instance
+```
+A tainted resource will be destroyed and recreated during the next apply.
+
+Run terraform apply now:
+
+```text
+terraform apply
+```
+
+Verify everything worked by looking at the contents of the ip_address.txt file.
+It contains the IP address, just as you asked.
