@@ -321,3 +321,28 @@ Google Cloud allows customers to manage their own [Custom Operating Systems](htt
 
 Terraform uses provisioners to upload files, run shell scripts, or install and trigger other software like configuration management tools.
 
+```text
+resource "google_compute_instance" "vm_instance" {
+  name         = "terraform-instance"
+  machine_type = "e2-micro"
+  tags         = ["web", "dev"]
+
+  provisioner "local-exec" {
+    command = "echo ${self.name}:  ${self.network_interface[0].access_config[0].nat_ip} >> ip_address.txt"
+  }
+
+  # ...
+}
+```
+
+This adds a provisioner block within the resource block. Multiple provisioner blocks can be added to define multiple provisioning steps. **Terraform supports many provisioners**, but for this example you are using the **local-exec provisioner**.
+
+**The local-exec provisioner** executes a command locally on the machine running Terraform, not the VM instance itself. You're using this provisioner versus the others so we don't have to worry about specifying any connection info right now.
+
+This also shows a more complex example of string interpolation than you've seen before. Each VM instance can have multiple network interfaces, so refer to the first one with network_interface[0], count starting from 0, as most programming languages do. Each network interface can have multiple access_config blocks as well, so once again you specify the first one.
+
+Run terraform apply:
+
+```text
+terraform apply
+```
