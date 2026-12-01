@@ -141,3 +141,32 @@ Navigate back to your **main.tf** file in the Editor. You will now replace the c
   }
 }
 ```
+
+**3.9)** Run the following command to initialize your backend again, this time to automatically migrate the state:
+
+```text
+terraform init -migrate-state
+```
+
+**3.10)**
+
+Enter yes at the prompt to confirm.
+
+In the Cloud Console, in the Navigation menu, click **Cloud Storage > Buckets**.
+
+Click on your bucket and navigate to the file **terraform/state/default.tfstate**. Your state file now exists in a Cloud Storage bucket!
+
+```text
+terraform init -migrate-state
+```
+
+
+## Refresh the state:
+
+The terraform refresh command is used to reconcile the state Terraform knows about (via its state file) with the real-world infrastructure. This can be used to detect any drift from the last-known state and to update the state file.
+
+This does not modify infrastructure, but does modify the state file. If the state is changed, this may cause changes to occur during the next plan or apply.
+
+
+
+
