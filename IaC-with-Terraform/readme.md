@@ -317,7 +317,7 @@ terraform apply
 
 The compute instance you launched at this point is based on the Google image given, but has no additional software installed or configuration applied.
 
-Google Cloud allows customers to manage their own [Custom Operating Systems](https://cloud.google.com/compute/docs/images/create-delete-deprecate-private-images)  custom operating system images. This can be a great way to ensure that the instances you provision with Terraform are pre-configured based on your needs. [Packer ](https://www.packer.io/)  is the perfect tool for this and includes a builder for Google Cloud.
+Google Cloud allows customers to manage their own [Custom Operating Systems](https://cloud.google.com/compute/docs/images/create-delete-deprecate-private-images)  custom operating system images. This can be a great way to ensure that the instances you provision with Terraform are pre-configured based on your needs. [Packer ](https://www.packer.io/)  is the perfect tool for this and includes a [builder for Google Cloud ](https://www.packer.io/docs/builders/googlecompute.html)  .
 
 Terraform uses provisioners to upload files, run shell scripts, or install and trigger other software like configuration management tools.
 
