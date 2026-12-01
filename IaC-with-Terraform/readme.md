@@ -14,8 +14,11 @@
 **Iac:** is the process of **managing infrastructure in a file or files** rather than manually configuring resources in a user interface. **A resource** in this instance is any piece of infrastructure in a given environment, such as a VM, security group, network interface, etc.
 
 **Scope** - Confirm what resources need to be created for a given project.
+
 **Author** - Create the configuration file in HCL based on the **scoped parameters**.
+
 **Initialize** - **Run terraform init** in the project directory with the configuration files. This downloads the correct provider plug-ins for the project.
+
 **Plan & Apply** - Run terraform plan to verify creation process and then **terraform apply** to create real resources as well as the state file that compares future changes in your configuration files to what actually exists in your deployment environment.
 
 ## 2. Topology and BGP Neighbor Establishment
