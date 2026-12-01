@@ -127,3 +127,17 @@ terraform show
 **A Cloud Storage backend:** stores the state as an object in a configurable prefix in a given bucket on Cloud Storage. This backend also supports state locking. This locks your state for all operations that could write state. This prevents others from acquiring the lock and potentially corrupting your state.
 
 State locking happens automatically on all operations that could write state. You won't see any message that it is happening. If state locking fails, Terraform does not continue. You can disable state locking for most commands with the -lock flag, but this is not recommended.
+
+```text
+terraform show
+```
+
+Navigate back to your main.tf file in the Editor. You will now replace the current local backend with a gcs backend.
+
+```textterraform {
+  backend "gcs" {
+    bucket  = "BUCKET_NAME"
+    prefix  = "terraform/state"
+  }
+}
+```
