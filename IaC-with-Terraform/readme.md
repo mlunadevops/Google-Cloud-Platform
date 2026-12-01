@@ -215,3 +215,13 @@ Run the following command to recreate your network and instance:
 ```text
 terraform apply
 ```
+Assign an static IP address:
+
+**5.2)**  Add the following to your **main.tf** configuration file to assign a static IP to the VM instance:
+
+```text
+resource "google_compute_address" "vm_static_ip" {
+  name = "terraform-static-ip"
+}
+```
+
