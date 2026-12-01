@@ -132,7 +132,7 @@ State locking happens automatically on all operations that could write state. Yo
 terraform show
 ```
 
-Navigate back to your main.tf file in the Editor. You will now replace the current local backend with a gcs backend.
+Navigate back to your **main.tf** file in the Editor. You will now replace the current local backend with a gcs backend.
 
 ```textterraform {
   backend "gcs" {
