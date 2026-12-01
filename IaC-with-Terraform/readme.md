@@ -236,7 +236,7 @@ Mejor se agrega la linea de la siguiente manera:
 sed -i '/resource "google_compute_instance" "vm_instance"/i resource "google_compute_address" "vm_static_ip" {\n  name = "terraform-static-ip"\n}\n' main.tf
 ```
 
-Quedando el main.tf
+Quedando el **main.tf** de la siguiente manera:
 
 ```text
 terraform {
