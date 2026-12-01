@@ -171,6 +171,7 @@ terraform apply
 
 **A destructive change:** is a change that requires the provider to replace the existing resource rather than updating it. This usually happens because the cloud provider doesn't support updating the resource in the way described by your configuration. **En este punto esta cambiando la imagen que utilizara la VM  image = "cos-cloud/cos-stable"** anteriormente teniamos  **image = "debian-cloud/debian-12"**.
 
+**4.1**) Edit the **boot_disk block** inside the vm_instance resource in your **main.tf** configuration file and change it to the following:
 
 ```text
   boot_disk {
@@ -178,5 +179,11 @@ terraform apply
       image = "cos-cloud/cos-stable"
     }
   }
+```
+
+**4.2**) Now run terraform apply to create the compute instance:
+
+```text
+terraform apply
 ```
 
