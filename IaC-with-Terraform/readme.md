@@ -149,4 +149,8 @@ resource "google_compute_instance" "vm_instance" {
 }
 ```
 
+**3.6**) Now run terraform apply to create the compute instance:
 
+```text
+terraform apply
+```
