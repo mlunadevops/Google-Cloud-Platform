@@ -29,9 +29,6 @@
 
 ## Install Terraform
 
-**Parts 1 and 2:** Create a Python virtual environment (venv).
-We are going to create an "isolated space" to install pyATS without affecting the VM's base system.
-
 **3.1) Install Terraform:**
 
 ```text
@@ -158,9 +155,7 @@ terraform apply
 ![Terraform Created instance](images/04Terraformcreateinstance.png)
 
 
-**3.3**) Changing resources, In addition to creating resources, Terraform can also make changes to those resources.
-
-Add a tags argument to your vm_instance resource in the main.tf file so that it looks like
+**3.3**) Changing resources, In addition to creating resources, Terraform can also make changes to those resources. Add a tags argument to your **vm_instance** resource in the **main.tf** file so that it looks like
 
 ```text
 resource "google_compute_instance" "vm_instance" {
