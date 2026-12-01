@@ -230,6 +230,12 @@ resource "google_compute_address" "vm_static_ip" {
 }
 ```
 
+Mejor se agrega la linea de la siguiente manera:
+
+```text
+sed -i '/resource "google_compute_instance" "vm_instance"/i resource "google_compute_address" "vm_static_ip" {\n  name = "terraform-static-ip"\n}\n' main.tf
+```
+
 **5.1)** Terraform plan:
 
 Unlike terraform apply, the plan command will only show what would be changed, and never actually apply the changes directly. Notice that the only change you have made so far is to add a static IP. Next, you need to attach the IP address to your instance.
