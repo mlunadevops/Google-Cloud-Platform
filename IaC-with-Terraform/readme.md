@@ -313,3 +313,11 @@ terraform plan
 terraform apply
 ```
 
+## 7 Provision infrastructure.
+
+The compute instance you launched at this point is based on the Google image given, but has no additional software installed or configuration applied.
+
+Google Cloud allows customers to manage their own [Custom Operating Systems](https://cloud.google.com/compute/docs/images/create-delete-deprecate-private-images)  custom operating system images. This can be a great way to ensure that the instances you provision with Terraform are pre-configured based on your needs. Packer is the perfect tool for this and includes a builder for Google Cloud.
+
+Terraform uses provisioners to upload files, run shell scripts, or install and trigger other software like configuration management tools.
+
