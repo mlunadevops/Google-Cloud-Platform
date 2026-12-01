@@ -227,7 +227,23 @@ resource "google_compute_address" "vm_static_ip" {
 
 **5.1)** Terraform plan:
 
+Unlike terraform apply, the plan command will only show what would be changed, and never actually apply the changes directly. Notice that the only change you have made so far is to add a static IP. Next, you need to attach the IP address to your instance.
+
 ```text
 terraform plan
 ```
 
+**5.2)**  Update the network_interface configuration for your instance like so:
+
+```text
+  network_interface {
+    network = google_compute_network.vpc_network.self_link
+    access_config {
+      nat_ip = google_compute_address.vm_static_ip.address
+    }
+  }
+```
+
+```text
+terraform plan -out static_ip
+```
