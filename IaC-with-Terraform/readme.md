@@ -144,9 +144,23 @@ resource "google_compute_instance" "vm_instance" {
   }
 }
 ```
-
 **3.6**) Now run terraform apply to create the compute instance:
 
 ```text
 terraform apply
 ```
+
+**3.6**) Changing resources, In addition to creating resources, Terraform can also make changes to those resources.
+
+Add a tags argument to your vm_instance resource in the main.tf file so that it looks lik
+
+```text
+resource "google_compute_instance" "vm_instance" {
+  name         = "terraform-instance"
+  machine_type = "e2-micro"
+  tags         = ["web", "dev"] # Add this line
+  # ...
+}
+```
+
+
