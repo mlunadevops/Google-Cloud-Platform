@@ -225,3 +225,9 @@ resource "google_compute_address" "vm_static_ip" {
 }
 ```
 
+**5.1)** Terraform plan:
+
+```text
+terraform plan
+```
+
