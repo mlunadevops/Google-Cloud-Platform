@@ -189,4 +189,14 @@ terraform apply
 ```text
 terraform apply
 ```
+
 The **prefix -/+ means that Terraform will destroy and recreate the resource, rather than updating it in-place**. While some attributes can be updated in-place (which are shown with the ~ prefix), changing the boot disk image for an instance requires recreating it. Terraform and the Google Cloud provider handle these details for you, and the execution plan makes it clear what Terraform will do.
+
+**4.3)** Destroy Infraesctructure:
+
+```text
+terraform destroy
+```
+
+**The - prefix indicates** that the instance and the network will be destroyed. As with apply, Terraform shows its execution plan and waits for approval before making any changes.
+
