@@ -16,6 +16,6 @@
 
 | Case | Title | Description |
 | :--- | :--- | :--- |
-| **01** | [Terraform](./case-01-Google-Auth/) | Agentes Claude . |
+| **01** | [Terraform](./case-01-Google-Auth/) | Terraform Fundamentals |
 | **02** | [Packet Tracert & VS CODE](./case-02-PT-MCP-VS-Code/) | Conecta Packet Tracert con MCP |
 | **03** | [Conectar Chatbox usando Openrouter](./case-03-Chatbox-Openrouter-MCP/) | Conecta Chatbox   |
