@@ -37,7 +37,7 @@ The infrastructure Terraform can manage includes both low-level components such 
 ## 3. IMPLEMENTATION:
 
 
-**1.1) Instalar Terraform:**
+**3.1) Instalar Terraform:**
 
 ```text
 cat <<'EOF' > ~/.customize_environment
@@ -48,28 +48,41 @@ sudo apt update && sudo apt install -y terraform
 EOF
 bash ~/.customize_environment
 ```
-
-**1.2) Enter the virtual environment:**
+**3.2)** To verify that Terraform has been installed correctly, run:
 
 ```text
-cd csr1kv
+terraform --version
 ```
 
-**Part 3:** Use the pyATS Testing Library
+## Task 4. Build the infrastructure
 
-**3.1) Install pyATS**
+With Terraform installed, you can immediately start creating some infrastructure.
 
-Inside the virtual environment (make sure you see (csr1kv) in your terminal), run:
+**Configuration:** The set of files used to describe infrastructure in Terraform is simply known as a **Terraform configuration**. In this section, you will write your first configuration to launch a single VM instance. The format of the configuration files can be found in the Terraform Language Documentation. We recommend using JSON for creating configuration files.
+
+In Cloud Shell, create an empty configuration file named instance.tf with the following command:
 
 ```text
-pip3 install pyats[full]
+touch instance.tf
 ```
 
-
-**3.2) Verify the installation**
-
-Verify that it was installed correctly by running:
+**4.1)** Click the **instance.tf** file and add the following content in it:
 
 ```text
-pyats --help
+resource "google_compute_instance" "default" {
+  project      = "Project ID"
+  zone         = "zone"
+  name         = "terraform"
+  machine_type = "e2-medium"
+  boot_disk {
+    initialize_params {
+      image = "Debian image ID"
+    }
+  }
+  network_interface {
+    network = "default"
+    access_config {
+    }
+  }
+}
 ```
