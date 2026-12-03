@@ -120,10 +120,15 @@ resource "google_compute_instance" "default" {
 terraform init
 ```
 
-
 **5.2)** Create an execution plan:
-
 
 ```text
 terraform plan
 ```
+
+**5.3)** Aplicar cambios:
+
+```text
+terraform apply
+```
+
