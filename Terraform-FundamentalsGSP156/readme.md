@@ -19,19 +19,17 @@
 
 **A Resource:**  Is any infrastructure component that Terraform creates or manages, such as a VM, network, disk, or database.
 
-**main.tf:**
+**main.tf:** Archivo donde se guarda toda la topologia.
 
-Una buena practica para el **main.tf**, es en realidad,
-
-Terraform automatically reads all .tf files in the directory, so you do not need one huge main.tf.
+Una buena practica para el **main.tf**, es en realidad, que no sea un solo archivo si no que sean varios archivos, de esta manera Terraform automatically reads all .tf files in the directory, so you do not need one huge **main.tf**.
 
 For example:
 
-provider.tf → provider configuration
-network.tf → VPC, subnets, gateways
-compute.tf → EC2 instances, VMs
-variables.tf → input variables
-outputs.tf → outputs
+**provider.tf** → provider configuration
+**network.tf** → VPC, subnets, gateways
+**compute.tf** → EC2 instances, VMs
+**variables.tf** → input variables
+**outputs.tf** → outputs
 
 ```text
 terraform-project/
