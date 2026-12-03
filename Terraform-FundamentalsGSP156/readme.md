@@ -111,3 +111,10 @@ resource "google_compute_instance" "default" {
   }
 }
 ```
+
+## Task 5. Initialization:
+
+
+```text
+terraform init
+```
