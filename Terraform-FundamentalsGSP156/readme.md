@@ -36,7 +36,6 @@ The infrastructure Terraform can manage includes both low-level components such 
 
 ## 3. IMPLEMENTATION:
 
-
 **3.1) Instalar Terraform:**
 
 ```text
@@ -60,7 +59,7 @@ With Terraform installed, you can immediately start creating some infrastructure
 
 **Configuration:** The set of files used to describe infrastructure in Terraform is simply known as a **Terraform configuration**. In this section, you will write your first configuration to launch a single VM instance. The format of the configuration files can be found in the Terraform Language Documentation. We recommend using JSON for creating configuration files.
 
-In Cloud Shell, create an empty configuration file named instance.tf with the following command:
+In Cloud Shell, create an empty configuration file named **instance.tf** with the following command:
 
 ```text
 touch instance.tf
