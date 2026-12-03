@@ -114,7 +114,16 @@ resource "google_compute_instance" "default" {
 
 ## Task 5. Initialization:
 
+**5.1)** Create an execution plan:
 
 ```text
 terraform init
+```
+
+
+**5.2)** Create an execution plan:
+
+
+```text
+terraform plan
 ```
