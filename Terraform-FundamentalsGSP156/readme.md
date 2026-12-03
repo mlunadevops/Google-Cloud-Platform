@@ -132,3 +132,8 @@ terraform plan
 terraform apply
 ```
 
+**5.4)** In Cloud Shell, run the following command to inspect the current state:
+
+```text
+terraform show
+```
