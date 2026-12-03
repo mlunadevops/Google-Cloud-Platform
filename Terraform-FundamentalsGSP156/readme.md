@@ -17,7 +17,33 @@
 
 **Terraform:** is a tool for building, changing, and versioning infrastructure safely and efficiently. Terraform can manage existing, popular service providers and custom in-house solutions.
 
-**A Resource:**  Is any infrastructure component that Terraform creates or manages, such as a VM, network, disk, or database
+**A Resource:**  Is any infrastructure component that Terraform creates or manages, such as a VM, network, disk, or database.
+
+**main.tf:**
+
+Una buena practica para el **main.tf**, es en realidad,
+
+Terraform automatically reads all .tf files in the directory, so you do not need one huge main.tf.
+
+For example:
+
+provider.tf → provider configuration
+network.tf → VPC, subnets, gateways
+compute.tf → EC2 instances, VMs
+variables.tf → input variables
+outputs.tf → outputs
+
+```text
+terraform-project/
+
+├── main.tf
+├── provider.tf
+├── network.tf
+├── compute.tf
+├── variables.tf
+├── outputs.tf
+└── terraform.tfvars
+```
 
 Configuration files describe to Terraform the components needed to run a single application or your entire data center. Terraform generates an execution plan describing what it will do to reach the desired state, and then executes it to build the described infrastructure. As the configuration changes, Terraform can determine what changed and create incremental execution plans that can be applied.
 
