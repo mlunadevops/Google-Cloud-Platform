@@ -58,8 +58,6 @@ The infrastructure Terraform can manage includes both low-level components such 
 
 ## 2. Topology and BGP Neighbor Establishment
 
-
-
 ## 3. IMPLEMENTATION:
 
 **3.1) Instalar Terraform:**
@@ -67,6 +65,8 @@ The infrastructure Terraform can manage includes both low-level components such 
 Obtener el enlace:
 
 En GitHub, abre el archivo del script, haz clic en **Raw** y copia la **URL**:
+
+3.1.1) Descargar el script con curl: **curl -O**
 
 ![Obtener Link script](images/02Link.png)
 
