@@ -68,10 +68,6 @@ The infrastructure Terraform can manage includes both low-level components such 
 curl -s https://raw.githubusercontent.com/mlunadevops/Google-Cloud-Platform/main/Terraform-FundamentalsGSP156/scripts/tfinstall.sh | bash
 ```
 
-https://raw.githubusercontent.com/mlunadevops/Google-Cloud-Platform/blob/main/Terraform-FundamentalsGSP156/scripts/tfinstall.sh
-
-https://raw.githubusercontent.com/mlunadevops/Google-Cloud-Platform/main/Terraform-FundamentalsGSP156/scripts/tfinstall.sh
-
 **3.2)** To verify that Terraform has been installed correctly, run:
 
 ```text
