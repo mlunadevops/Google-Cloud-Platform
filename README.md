@@ -20,7 +20,7 @@
 | Case | Title | Description |
 | :--- | :--- | :--- |
 | **01** | [Terraform](./Terraform-FundamentalsGSP156/) | Terraform Fundamentals |
-| **02** | [Packet Tracert & VS CODE](./case-02-PT-MCP-VS-Code/) | IaC with Terraform (Crear, modificar, aprovisionar y destruir infraestructura). |
+| **02** | [Packet Tracert & VS CODE](./case-02-PT-MCP-VS-Code/) | IaC with Terraform (Create, modify, provisioning & destroy infraestructure). |
 | **03** | [Conectar Chatbox usando Openrouter](./case-03-Chatbox-Openrouter-MCP/) | Conecta Chatbox   |
 
 
