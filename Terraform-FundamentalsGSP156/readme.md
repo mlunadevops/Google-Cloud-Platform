@@ -65,13 +65,7 @@ The infrastructure Terraform can manage includes both low-level components such 
 **3.1) Instalar Terraform:**
 
 ```text
-cat <<'EOF' > ~/.customize_environment
-# Set up HashiCorp repository and install Terraform
-wget -O - https://apt.releases.hashicorp.com/gpg | sudo gpg --dearmor -o /usr/share/keyrings/hashicorp-archive-keyring.gpg
-echo "deb [arch=$(dpkg --print-architecture) signed-by=/usr/share/keyrings/hashicorp-archive-keyring.gpg] https://apt.releases.hashicorp.com $(grep -oP '(?<=UBUNTU_CODENAME=).*' /etc/os-release || lsb_release -cs) main" | sudo tee /etc/apt/sources.list.d/hashicorp.list
-sudo apt update && sudo apt install -y terraform
-EOF
-bash ~/.customize_environment
+curl -s https://raw.githubusercontent.com/mlunadevops/Google-Cloud-Platform/main/Terraform-FundamentalsGSP156/scripts/tfinstall.sh | bash
 ```
 **3.2)** To verify that Terraform has been installed correctly, run:
 
