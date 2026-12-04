@@ -85,8 +85,6 @@ B) Click en **raw**.
 curl -s https://raw.githubusercontent.com/mlunadevops/Google-Cloud-Platform/main/Terraform-FundamentalsGSP156/scripts/tfinstall.sh | bash
 ```
 
-curl -s https://raw.githubusercontent.com/mlunadevops/Google-Cloud-Platform/refs/heads/main/Terraform-FundamentalsGSP156/scripts/tfinstall.sh
-
 **3.2)** To verify that Terraform has been installed correctly, run:
 
 ```text
