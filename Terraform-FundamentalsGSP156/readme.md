@@ -66,10 +66,9 @@ The infrastructure Terraform can manage includes both low-level components such 
 
 Obtener el enlace:
 
-En GitHub, abre el archivo del script, haz clic en Raw y copia la URL:
+En GitHub, abre el archivo del script, haz clic en **Raw** y copia la **URL**:
 
 ![Obtener Link script](images/02Link.png)
-
 
 
 ```text
