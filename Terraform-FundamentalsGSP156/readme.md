@@ -64,8 +64,13 @@ The infrastructure Terraform can manage includes both low-level components such 
 
 **3.1) Instalar Terraform:**
 
+Obtener el enlace:
+
+En GitHub, abre el archivo del script, haz clic en Raw y copia la URL:
 
 ![Obtener Link script](images/02Link.png)
+
+
 
 ```text
 curl -s https://raw.githubusercontent.com/mlunadevops/Google-Cloud-Platform/main/Terraform-FundamentalsGSP156/scripts/tfinstall.sh | bash
