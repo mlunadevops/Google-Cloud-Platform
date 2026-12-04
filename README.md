@@ -19,7 +19,7 @@
 
 | Case | Title | Description |
 | :--- | :--- | :--- |
-| **01** | [Terraform GSP750](./Terraform-FundamentalsGSP156/) | Terraform Fundamentals |
+| **01** | [Terraform GSP156](./Terraform-FundamentalsGSP156/) | Terraform Fundamentals |
 | **02** | [Packet GSP750](./case-02-PT-MCP-VS-Code/) | IaC with Terraform (Create, modify, provisioning & destroy infraestructure). |
 | **03** | [Conectar Chatbox usando Openrouter](./case-03-Chatbox-Openrouter-MCP/) | Conecta Chatbox   |
 
