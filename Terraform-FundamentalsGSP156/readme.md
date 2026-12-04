@@ -66,9 +66,9 @@ Obtener el enlace:
 
 En GitHub, abre el archivo del script, haz clic en **Raw** y copia la **URL**:
 
-3.1.1) Descargar el script con curl: **curl -O**
+**3.1.1)** Descargar el script con curl: **curl -O**
 
-3.1.2) Descargar el script con curl: **wget**
+**3.1.2)** Descargar el script con curl: **wget**
 
 ![Obtener Link script](images/02Link.png)
 
