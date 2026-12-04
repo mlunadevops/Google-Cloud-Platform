@@ -1,6 +1,6 @@
 # TECHNICAL LOG & AUTOMATION ENGINEERING GUIDE
 
-## Terraform Fundamentasl GSP156
+## Terraform Fundamentals GSP156
 **CCNP Miguelangel Luna**
 
 ---
@@ -66,9 +66,15 @@ The infrastructure Terraform can manage includes both low-level components such 
 
 https://raw.githubusercontent.com/mlunadevops/Google-Cloud-Platform/main/Terraform-FundamentalsGSP156/scripts/tfinstall.sh
 
+https://raw.githubusercontent.com/mlunadevops/Google-Cloud-Platform/refs/heads/main/Terraform-FundamentalsGSP156/scripts/tfinstall.sh
+
+02Link.png
+
 ```text
 curl -s https://raw.githubusercontent.com/mlunadevops/Google-Cloud-Platform/main/Terraform-FundamentalsGSP156/scripts/tfinstall.sh | bash
 ```
+
+curl -s https://raw.githubusercontent.com/mlunadevops/Google-Cloud-Platform/refs/heads/main/Terraform-FundamentalsGSP156/scripts/tfinstall.sh
 
 **3.2)** To verify that Terraform has been installed correctly, run:
 
