@@ -23,6 +23,8 @@ Herramientas:
 
 **3.** Terragrunt.
 
+**4.** OpenTofu
+
 
 **Terraform:** is a tool for building, changing, and versioning infrastructure safely and efficiently. Terraform can manage existing, popular service providers and custom in-house solutions.
 
