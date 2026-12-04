@@ -72,9 +72,11 @@ En GitHub, abre el archivo del script, haz clic en **Raw** y copia la **URL**:
 
 **3.1.3)** Ejecutar el script con curl: **curl -s**
 
-Para obtener el link del script: 
+Para obtener el link del script, navegar a donde esta el script, como muestra la siguiente imagen: 
 
+A) Navegar donde esta el script.
 
+B) Click en **raw**.
 
 ![Obtener Link script](images/02Link.png)
 
