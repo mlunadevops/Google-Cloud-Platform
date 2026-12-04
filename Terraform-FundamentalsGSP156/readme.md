@@ -15,6 +15,11 @@
 
 ## 1. Introduction and Theoretical Framework
 
+Herramientas: 
+
+**1.** VS Code + Terraform Extension
+
+
 **Terraform:** is a tool for building, changing, and versioning infrastructure safely and efficiently. Terraform can manage existing, popular service providers and custom in-house solutions.
 
 **A Resource:**  Is any infrastructure component that Terraform creates or manages, such as a VM, network, disk, or database.
