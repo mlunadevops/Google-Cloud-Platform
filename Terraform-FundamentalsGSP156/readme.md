@@ -62,13 +62,19 @@ The infrastructure Terraform can manage includes both low-level components such 
 
 **3.1) Instalar Terraform:**
 
-Obtener el enlace:
+Obtener el enlace **(Link)**:
 
 En GitHub, abre el archivo del script, haz clic en **Raw** y copia la **URL**:
 
 **3.1.1)** Descargar el script con curl: **curl -O**
 
-**3.1.2)** Descargar el script con curl: **wget**
+**3.1.2)** Descargar el script con wget: **wget**
+
+**3.1.3)** Ejecutar el script con curl: **curl -s**
+
+Para obtener el link del script: 
+
+
 
 ![Obtener Link script](images/02Link.png)
 
