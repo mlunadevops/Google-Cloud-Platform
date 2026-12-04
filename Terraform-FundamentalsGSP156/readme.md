@@ -15,6 +15,8 @@
 
 ## 1. Introduction and Theoretical Framework
 
+**Terraform:** is a tool for building, changing, and versioning infrastructure safely and efficiently. Terraform can manage existing, popular service providers and custom in-house solutions.
+
 Herramientas: 
 
 **1.** VS Code + Terraform Extension.
@@ -24,9 +26,6 @@ Herramientas:
 **3.** Terragrunt.
 
 **4.** OpenTofu
-
-
-**Terraform:** is a tool for building, changing, and versioning infrastructure safely and efficiently. Terraform can manage existing, popular service providers and custom in-house solutions.
 
 **A Resource:**  Is any infrastructure component that Terraform creates or manages, such as a VM, network, disk, or database.
 
