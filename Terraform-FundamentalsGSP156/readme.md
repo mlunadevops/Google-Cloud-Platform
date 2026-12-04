@@ -58,7 +58,7 @@ The infrastructure Terraform can manage includes both low-level components such 
 
 ## 2. Topology and BGP Neighbor Establishment
 
-![BGP WEIGTH](images/01Topologia.jpg)
+
 
 ## 3. IMPLEMENTATION:
 
@@ -68,7 +68,8 @@ https://raw.githubusercontent.com/mlunadevops/Google-Cloud-Platform/main/Terrafo
 
 https://raw.githubusercontent.com/mlunadevops/Google-Cloud-Platform/refs/heads/main/Terraform-FundamentalsGSP156/scripts/tfinstall.sh
 
-02Link.png
+
+![Obtener Link script](images/02Link.png)
 
 ```text
 curl -s https://raw.githubusercontent.com/mlunadevops/Google-Cloud-Platform/main/Terraform-FundamentalsGSP156/scripts/tfinstall.sh | bash
