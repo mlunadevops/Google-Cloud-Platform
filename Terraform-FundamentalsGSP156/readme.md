@@ -19,7 +19,9 @@ Herramientas:
 
 **1.** VS Code + Terraform Extension.
 
-**2.** Terraform Graph
+**2.** Terraform Graph.
+
+**3.** Terragrunt.
 
 
 **Terraform:** is a tool for building, changing, and versioning infrastructure safely and efficiently. Terraform can manage existing, popular service providers and custom in-house solutions.
