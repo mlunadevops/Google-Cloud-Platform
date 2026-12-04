@@ -159,3 +159,12 @@ terraform apply
 ```text
 terraform show
 ```
+
+Agregar un recurso por linea de comandos:
+
+Opción 2: Agregarlo desde la terminal
+Ejecuta este comando en Cloud Shell para insertarlo justo antes de resource "google_compute_instance":
+
+```text
+sed -i '/resource "google_compute_instance" "vm_instance"/i resource "google_compute_address" "vm_static_ip" {\n  name = "terraform-static-ip"\n}\n' main.tf
+```
