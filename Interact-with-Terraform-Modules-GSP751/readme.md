@@ -26,6 +26,16 @@
 ```
 **IMPORTANT** Where you run terraform **init/plan/apply** is the **Root Module**
 
+```text
+project/
+├── main.tf          <-- Root module
+├── variables.tf
+└── modules/
+    └── vpc/
+        ├── main.tf  <-- Child module
+        └── outputs.tf
+```
+
 **Calling Modules:** Terraform commands only directly use the configuration files in one directory, which is usually the current **working directory**. However, your configuration can use module blocks to call modules in other directories.
 
 
