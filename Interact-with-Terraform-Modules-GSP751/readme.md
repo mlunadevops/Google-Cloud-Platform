@@ -63,6 +63,8 @@ curl -s https://raw.githubusercontent.com/mlunadevops/Google-Cloud-Platform/refs
 
 Task 3.1 Use modules from the Registry:
 
+[TF Module](./images/01tfmodule.png)
+
 
 
 
