@@ -61,12 +61,12 @@ curl -s https://raw.githubusercontent.com/mlunadevops/Google-Cloud-Platform/refs
 
 ## Task 3. Build the infrastructure:
 
-**Un módulo:** es un conjunto de recursos ya preparados para realizar una tarea específica.
-
-Analogía sencilla: Imagina que quieres construir una casa:
+**Un módulo:** es un conjunto de recursos ya preparados para realizar una tarea específica. Analogía sencilla: Imagina que quieres construir una casa:
 
 **Recurso =** un ladrillo.
 **Módulo =** una casa prefabricada.
+
+En este punto vamos a utilizar la plantilla de modulo que vamos a descargar desde [Terraform Registry Page](https://registry.terraform.io/modules/terraform-google-modules/network/google/3.3.0):
 
 Task 3.1 Use modules from the [Terraform Registry Page](https://registry.terraform.io/modules/terraform-google-modules/network/google/3.3.0):
 
