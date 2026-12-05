@@ -38,7 +38,7 @@ project/
         └── outputs.tf
 ```
 
-
+Module best practices:
 
 
 
