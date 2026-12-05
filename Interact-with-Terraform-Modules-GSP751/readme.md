@@ -40,6 +40,16 @@ project/
 
 Module best practices:
 
+It is recommended that every Terraform practitioner use modules by following these best practices:
+
+1) Start writing your configuration with a plan for modules.
+
+2) Use local modules to organize and encapsulate your code.
+
+3) Use the public Terraform Registry to find useful modules.
+
+   
+
 
 
 ## 2. Topology and BGP Neighbor Establishment
