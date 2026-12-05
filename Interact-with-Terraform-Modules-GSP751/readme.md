@@ -72,31 +72,13 @@ Task 3.1 Use modules from the [Terraform Registry Page](https://registry.terrafo
 
 ![Obtener Link script](images/01tfmodule.png)
 
-
-
-
-
-
-With Terraform installed, you can immediately start creating some infrastructure.
-
-**Configuration:** The set of files used to describe infrastructure in Terraform is simply known as a **Terraform configuration**. In this section, you will write your first configuration to launch a single VM instance. The format of the configuration files can be found in the Terraform Language Documentation. We recommend using JSON for creating configuration files.
-
-In Cloud Shell, create an empty configuration file named **instance.tf** with the following command:
+¿Qué significa este código?
 
 ```text
-touch instance.tf
+module "network" {
+  source  = "terraform-google-modules/network/google"
+  version = "2.5.0"
+}
 ```
 
-**4.1)** Click the **instance.tf** file and add the following content in it:
 
-```text
-
-```
-
-## Task 5. Initialization:
-
-**5.1)** Create an execution plan:
-
-```text
-terraform init
-```
