@@ -15,7 +15,17 @@
 
 ## 1. Introduction and Theoretical Framework
 
-**What is a Terraform module?:** Is a set of Terraform configuration files in a single directory, 
+**What is a Terraform module?:** Is a set of Terraform configuration files in a single directory,  example:
+
+```text
+├── LICENSE
+├── README.md
+├── main.tf
+├── variables.tf
+├── outputs.tf
+```
+
+
 
 **Terraform:** is a tool for building, changing, and versioning infrastructure safely and efficiently. Terraform can manage existing, popular service providers and custom in-house solutions.
 
