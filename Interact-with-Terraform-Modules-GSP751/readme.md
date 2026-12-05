@@ -15,7 +15,7 @@
 
 ## 1. Introduction and Theoretical Framework
 
-**What is a Terraform module?:** Is a set of Terraform configuration files in a single directory, IMPORTANT Where you run terraform **init/plan/apply** = **Root Module**. example:
+**What is a Terraform module?:** Is a set of Terraform configuration files in a single directory, this is a module, example:
 
 ```text
 ├── LICENSE
@@ -24,7 +24,9 @@
 ├── variables.tf
 ├── outputs.tf
 ```
+**IMPORTANT** Where you run terraform **init/plan/apply** is the **Root Module**
 
+**Calling Modules:** 
 
 
 
