@@ -63,10 +63,7 @@ curl -s https://raw.githubusercontent.com/mlunadevops/Google-Cloud-Platform/refs
 
 Task 3.1 Use modules from the Registry:
 
-[TF Module](./images/01tfmodule.png)
-
-
-
+![Obtener Link script](images/01tfmodule.png)
 
 With Terraform installed, you can immediately start creating some infrastructure.
 
