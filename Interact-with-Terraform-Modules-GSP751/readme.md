@@ -1,1 +1,57 @@
+# TECHNICAL LOG & AUTOMATION ENGINEERING GUIDE
 
+## Terraform Fundamentals GSP751
+**CCNP Miguelangel Luna**
+
+---
+
+## CONTENIDOS:
+
+| Case | Title | Description |
+| :--- | :--- | :--- |
+| **01** | [Claude & n8n AI Agents](./case-01-Google-Auth/) | Agentes Claude . |
+
+[Terraform Fundamentals GSP156](https://www.skills.google/focuses/1208?catalog_rank=%7B%22rank%22%3A1%2C%22num_filters%22%3A0%2C%22has_search%22%3Atrue%7D&locale=en&parent=catalog&search_id=107416744)
+
+## 1. Introduction and Theoretical Framework
+
+**Terraform:** is a tool for building, changing, and versioning infrastructure safely and efficiently. Terraform can manage existing, popular service providers and custom in-house solutions.
+
+## 2. Topology and BGP Neighbor Establishment
+
+## 3. IMPLEMENTATION:
+
+**3.1) Instalar Terraform:**
+
+
+![Obtener Link script](images/02Link.png)
+
+```text
+curl -s https://raw.githubusercontent.com/mlunadevops/Google-Cloud-Platform/main/Terraform-FundamentalsGSP156/scripts/tfinstall.sh | bash
+```
+
+## Task 4. Build the infrastructure
+
+With Terraform installed, you can immediately start creating some infrastructure.
+
+**Configuration:** The set of files used to describe infrastructure in Terraform is simply known as a **Terraform configuration**. In this section, you will write your first configuration to launch a single VM instance. The format of the configuration files can be found in the Terraform Language Documentation. We recommend using JSON for creating configuration files.
+
+In Cloud Shell, create an empty configuration file named **instance.tf** with the following command:
+
+```text
+touch instance.tf
+```
+
+**4.1)** Click the **instance.tf** file and add the following content in it:
+
+```text
+
+```
+
+## Task 5. Initialization:
+
+**5.1)** Create an execution plan:
+
+```text
+terraform init
+```
