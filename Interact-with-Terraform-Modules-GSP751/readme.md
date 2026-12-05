@@ -15,6 +15,8 @@
 
 ## 1. Introduction and Theoretical Framework
 
+**What is a Terraform module?:** Is a set of Terraform configuration files in a single directory, 
+
 **Terraform:** is a tool for building, changing, and versioning infrastructure safely and efficiently. Terraform can manage existing, popular service providers and custom in-house solutions.
 
 ## 2. Topology and BGP Neighbor Establishment
