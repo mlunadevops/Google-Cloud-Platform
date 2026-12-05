@@ -36,11 +36,9 @@ project/
         └── outputs.tf
 ```
 
-**Calling Modules:** Terraform commands only directly use the configuration files in one directory, which is usually the current **working directory**. However, your configuration can use module blocks to call modules in other directories.
+**Calling Modules:** Terraform commands only directly use the configuration files in one directory, which is usually the current **working directory**. However, your configuration can use module blocks to call modules in other directories. A module that is called by another configuration is sometimes referred to as a **"child module"** of that configuration.
 
 
-
-**Terraform:** is a tool for building, changing, and versioning infrastructure safely and efficiently. Terraform can manage existing, popular service providers and custom in-house solutions.
 
 ## 2. Topology and BGP Neighbor Establishment
 
