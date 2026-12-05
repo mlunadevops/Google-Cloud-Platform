@@ -59,7 +59,7 @@ It is recommended that every Terraform practitioner use modules by following the
 ![Obtener Link script](images/02Link.png)
 
 ```text
-curl -s https://raw.githubusercontent.com/mlunadevops/Google-Cloud-Platform/main/Terraform-FundamentalsGSP156/scripts/tfinstall.sh | bash
+curl -s https://raw.githubusercontent.com/mlunadevops/Google-Cloud-Platform/refs/heads/main/Interact-with-Terraform-Modules-GSP751/scripts/tfinstall.sh | bash
 ```
 
 ## Task 4. Build the infrastructure
