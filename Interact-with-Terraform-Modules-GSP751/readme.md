@@ -61,14 +61,14 @@ curl -s https://raw.githubusercontent.com/mlunadevops/Google-Cloud-Platform/refs
 
 ## Task 3. Build the infrastructure
 
-Task 3.1 Use modules from the Registry:
+Task 3.1 Use modules from the [Terraform Registry Page](https://registry.terraform.io/modules/terraform-google-modules/network/google/3.3.0):
 
 ![Obtener Link script](images/01tfmodule.png)
 
 https://registry.terraform.io/modules/terraform-google-modules/network/google/3.3.0
 
 
-[Terraform Registry Page](https://registry.terraform.io/modules/terraform-google-modules/network/google/3.3.0)
+
 
 
 
