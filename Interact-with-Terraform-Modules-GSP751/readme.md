@@ -65,13 +65,6 @@ Task 3.1 Use modules from the [Terraform Registry Page](https://registry.terrafo
 
 ![Obtener Link script](images/01tfmodule.png)
 
-https://registry.terraform.io/modules/terraform-google-modules/network/google/3.3.0
-
-
-
-
-
-
 With Terraform installed, you can immediately start creating some infrastructure.
 
 **Configuration:** The set of files used to describe infrastructure in Terraform is simply known as a **Terraform configuration**. In this section, you will write your first configuration to launch a single VM instance. The format of the configuration files can be found in the Terraform Language Documentation. We recommend using JSON for creating configuration files.
