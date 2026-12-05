@@ -59,11 +59,23 @@ It is recommended that every Terraform practitioner use modules by following the
 curl -s https://raw.githubusercontent.com/mlunadevops/Google-Cloud-Platform/refs/heads/main/Interact-with-Terraform-Modules-GSP751/scripts/tfinstall.sh | bash
 ```
 
-## Task 3. Build the infrastructure
+## Task 3. Build the infrastructure:
+
+**Un módulo:** es un conjunto de recursos ya preparados para realizar una tarea específica.
+
+Analogía sencilla: Imagina que quieres construir una casa:
+
+**Recurso =** un ladrillo.
+**Módulo =** una casa prefabricada.
 
 Task 3.1 Use modules from the [Terraform Registry Page](https://registry.terraform.io/modules/terraform-google-modules/network/google/3.3.0):
 
 ![Obtener Link script](images/01tfmodule.png)
+
+
+
+
+
 
 With Terraform installed, you can immediately start creating some infrastructure.
 
