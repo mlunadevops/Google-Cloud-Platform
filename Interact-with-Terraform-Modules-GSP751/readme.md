@@ -116,4 +116,4 @@ In the Cloud Shell Editor, still in the same directory, navigate to variables.tf
 
 Update the project_id variable to set the default value to your Project ID:
 
-
+![Estructura Proyecto](images/03variables.png)
