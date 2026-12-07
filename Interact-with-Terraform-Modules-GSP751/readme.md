@@ -145,6 +145,25 @@ Navigate to the **outputs.tf** file inside of your configuration's directory. Ve
 ![File Outputs](images/05outputstf.png)
 
 
-```text
+## Task 3.7:Provision infrastructure:
 
+When using a new module for the first time, you must run either terraform init or terraform get to install the module. When either of these commands is run, Terraform installs any new modules in the .terraform/modules directory within your configuration's working directory. For local modules, Terraform creates a symlink to the module's directory. Because of this, any changes to local modules are effective immediately, without your having to re-run terraform get.
+
+**Paso 3.7.1)** In Cloud Shell, navigate to your simple_project directory:
+
+```text
+cd ~/terraform-google-network/examples/simple_project
 ```
+
+**Paso 3.7.2)**  Initialize your Terraform configuration:
+
+```text
+terraform init
+```
+
+```text
+terraform apply
+```
+
+
+
