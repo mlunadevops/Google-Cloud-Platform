@@ -88,14 +88,18 @@ module "network" {
 
 To start, run the following commands in Cloud Shell to clone the example simple project from the Google Terraform modules GitHub repository and switch to the v6.0.1 branch:
 
-**Task 3.2** Clone the repo:
+**Task 3.2** Clone the repo: Clonamos un repo que ya tiene una plantilla para los modulos en GCP.
 
 ```text
 git clone https://github.com/terraform-google-modules/terraform-google-network
 cd terraform-google-network
 git checkout tags/v6.0.1 -b v6.0.1
 ```
+Con el comado tree de linux podemos ver la estructura del proyecto:
 
+
+
+**Task 3.3:**
 
 
 
