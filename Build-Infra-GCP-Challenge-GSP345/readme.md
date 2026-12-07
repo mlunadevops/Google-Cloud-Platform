@@ -1,5 +1,8 @@
 # TECHNICAL LOG & AUTOMATION ENGINEERING GUIDE
 
+**BUSCAR CHAT GEMINI CON LA SIGUIENTE INFO:** Dame la topologia del lab Build Infrastructure with Terraform on Google Cloud: Challenge Lab (GSP345) para entender en que consiste este Lab. Enlace de la info: https://gemini.google.com/app/ce185cf0ce366ff5
+
+
 ## Interact with Terraform Modules GSP345
 **CCNP Miguelangel Luna**
 
