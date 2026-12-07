@@ -112,17 +112,18 @@ module **"test-vpc-module"** defines a **Virtual Private Cloud (VPC)**, which pr
 
 Lo que se busca en esta seccion, es parametrizar un módulo de Terraform dentro del **main.tf** especificamente el module **"test-vpc-module"** para que sea **reutilizable y flexible en lugar de escribir valores fijos ("hardcodeados")** directamente dentro de la configuración principal del **main.tf**.
 
-En concreto, el módulo **terraform-google-modules/network/google (llamado test-vpc-module en main.tf)** es una **"plantilla"** ya hecha por la comunidad Google para crear una red **VPC y sus subredes**, este modulo se encuentra en **main.tf**. Para que funcione, se debe pasar ciertos datos obligatorios (project_id, network_name y subnets) y opcionales (mtu, logs, etc.), estas variables se cargan en el archivo **(variables.tf)**.
+En concreto, el módulo **terraform-google-modules/network/google (llamado test-vpc-module en main.tf)** es una **"plantilla"** ya hecha por la comunidad Google para crear una red **VPC y sus subredes**, este modulo se encuentra en **main.tf**. Para que funcione, se debe pasar ciertos datos obligatorios (project_id, network_name y subnets) y opcionales (mtu, logs, etc.), estas variables se cargan en el archivo **(variables.tf)** y luego se leen desde el  module **"test-vpc-module"** dentro del **main.tf**.
 
 **¿Qué se quiere lograr exactamente?**
 El flujo tiene dos partes conectadas:
 
-
 **Paso 1)** Crear variables en tu configuración raíz **(variables.tf)**:
-Defines variables propias de tu proyecto (como project_id y network_name) con valores por defecto (default). Esto centraliza los valores que podrías cambiar en el futuro sin tener que buscar dentro de todo el código.
+
+Defines variables propias de tu proyecto (**cproject_id** y **network_name**) con valores por defecto (default). Esto centraliza los valores que podrías cambiar en el futuro sin tener que buscar dentro de todo el código del **main.tf**.
 
 **Paso 2)** Pasar esas variables al módulo **(main.tf)**:
-Dentro del bloque module **"test-vpc-module"**, conectas los argumentos que espera el módulo con tus variables (var.project_id, var.network_name) y ajustas la región (REGION) de cada subred.
+
+Dentro del bloque module **"test-vpc-module"**, conectas los argumentos que espera el módulo con tus variables desde el **(variables.tf)** (var.project_id, var.network_name) y ajustas la región **(REGION)** de cada subred.
 
 
 
