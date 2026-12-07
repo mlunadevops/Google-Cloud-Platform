@@ -136,7 +136,6 @@ Dentro del module **"test-vpc-module"**, se cargan las variables desde **(variab
 ![Estructura Proyecto](images/04variablesentf.png)
 
 
-
 ```text
 
 ```
