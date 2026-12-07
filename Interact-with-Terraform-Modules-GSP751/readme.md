@@ -119,7 +119,7 @@ El flujo tiene dos partes conectadas:
 
 **Paso 1)** Crear variables en tu configuración raíz **(variables.tf)**:
 
-Defines variables en **(variables.tf)**, ej (**cproject_id** y **network_name**). Para luego llamarlas desde el module **"test-vpc-module"** en **main.tf**.
+Defines variables en **(variables.tf)**, ej (**var.project_id** y **var.network_name**). Para luego llamarlas desde el module **"test-vpc-module"** en **main.tf**.
 
 **Paso 2)** Pasar esas variables al módulo **(main.tf)**:
 
