@@ -165,5 +165,15 @@ terraform init
 terraform apply
 ```
 
+## Task 3.8: Clean up your infrastructure:
 
+**Paso 3.8.1)** Destroy the infrastructure you created:
 
+```text
+terraform destroy
+```
+
+```text
+cd ~
+rm -rd terraform-google-network -f
+```
