@@ -24,6 +24,9 @@
 ├── variables.tf
 ├── outputs.tf
 ```
+
+Los modulos pueden ser guardados en servicios como **Amazon S3** (Simple Storage Service) o los **buckets de Google Cloud Storage**, restricciones de seguridad.
+
 **IMPORTANT** Where you run terraform **init/plan/apply** is the **Root Module**
 
 **Calling Modules:** Terraform commands only directly use the configuration files in one directory, which is usually the current **working directory**. However, your configuration can use module blocks to call modules in other directories. A module that is called by another configuration is sometimes referred to as a **"child module"** of that configuration.
