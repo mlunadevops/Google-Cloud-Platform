@@ -135,14 +135,14 @@ Dentro del module **"test-vpc-module"**, se cargan las variables desde **(variab
 
 ![Estructura Proyecto](images/04variablesentf.png)
 
-Define root output values:
+## Task 3.6: Define root output values:
+
+Modules also have output values, which are defined within the module with the output keyword. 
+Module outputs are usually either passed to other parts of your configuration or defined as outputs in your root module. 
+
+Navigate to the **outputs.tf** file inside of your configuration's directory. Verify that the file contains the following:
 
 
-Modules also have output values, which are defined within the module with the output keyword. You can access them by referring to module.<MODULE NAME>.<OUTPUT NAME>. Like input variables, module outputs are listed under the outputs tab in the Terraform Registry.
-
-Module outputs are usually either passed to other parts of your configuration or defined as outputs in your root module. This lab includes examples of both.
-
-Navigate to the outputs.tf file inside of your configuration's directory. Verify that the file contains the following:
 
 
 
