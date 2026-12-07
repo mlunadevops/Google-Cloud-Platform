@@ -71,7 +71,7 @@ curl -s https://raw.githubusercontent.com/mlunadevops/Google-Cloud-Platform/refs
 
 En este punto vamos a utilizar la plantilla de modulo que vamos a descargar desde [Terraform Registry Page](https://registry.terraform.io/modules/terraform-google-modules/network/google/3.3.0):
 
-Task 3.1 Use modules from the [Terraform Registry Page](https://registry.terraform.io/modules/terraform-google-modules/network/google/3.3.0):
+**Task 3.1** Use modules from the [Terraform Registry Page](https://registry.terraform.io/modules/terraform-google-modules/network/google/3.3.0):
 
 ![Obtener Link script](images/01tfmodule.png)
 
@@ -83,5 +83,20 @@ module "network" {
   version = "2.5.0"
 }
 ```
+
+## Create a Terraform configuration
+
+To start, run the following commands in Cloud Shell to clone the example simple project from the Google Terraform modules GitHub repository and switch to the v6.0.1 branch:
+
+**Task 3.2** Clone the repo:
+
+```text
+git clone https://github.com/terraform-google-modules/terraform-google-network
+cd terraform-google-network
+git checkout tags/v6.0.1 -b v6.0.1
+```
+
+
+
 
 
