@@ -142,8 +142,7 @@ Module outputs are usually either passed to other parts of your configuration or
 
 Navigate to the **outputs.tf** file inside of your configuration's directory. Verify that the file contains the following:
 
-
-
+![File Outputs](images/05outputstf.png)
 
 
 ```text
