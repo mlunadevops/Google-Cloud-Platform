@@ -248,3 +248,7 @@ See the License for the specific language governing permissions and
 limitations under the License.
 EOF
 ```
+
+**Paso 3.9.5)** Your current module directory structure should now look like this, use the linux commman **tree**:
+
+![Muestra estructura](images/06tree.png)
