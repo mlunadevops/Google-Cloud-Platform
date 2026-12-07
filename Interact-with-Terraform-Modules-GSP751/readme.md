@@ -122,9 +122,12 @@ El flujo tiene dos partes conectadas:
 Defines variables dentro del archivo **(variables.tf)** para , las cuales seran:
 
 **project_id:** Variable del nombre del proyecto.
+
 **network_name:**. Variable del nombre de red.
 
-luego llamarlas desde el module **"test-vpc-module"** en **main.tf**
+![Estructura Proyecto](images/03variables.png)
+
+Para luego llamarlas desde el module **"test-vpc-module"** en **main.tf**
 
 **Paso 2)** Pasar esas variables al módulo **(main.tf)**:
 
@@ -134,7 +137,7 @@ In the Cloud Shell Editor, still in the same directory, navigate to variables.tf
 
 Update the project_id variable to set the default value to your Project ID:
 
-![Estructura Proyecto](images/03variables.png)
+
 
 ```text
 
