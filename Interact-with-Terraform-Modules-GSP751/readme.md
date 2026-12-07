@@ -110,7 +110,19 @@ module **"test-vpc-module"** defines a **Virtual Private Cloud (VPC)**, which pr
 
 **Task 3.5:**  Define **root input** variables:
 
+Lo que se busca en esta seccion, es parametrizar un módulo de Terraform para que sea **reutilizable y flexible en lugar de escribir valores fijos ("hardcodeados")** directamente dentro de la configuración principal.
 
+En concreto, el módulo **terraform-google-modules/network/google (llamado test-vpc-module en tu código)** es una **"plantilla"** o "función" ya hecha por Google/la comunidad para crear una red VPC y sus subredes. Para que funcione, se debe pasar ciertos datos obligatorios (project_id, network_name y subnets) y opcionales (mtu, logs, etc.).
+
+**¿Qué se quiere lograr exactamente?**
+El flujo tiene dos partes conectadas:
+
+
+**Paso 1)** Crear variables en tu configuración raíz **(variables.tf)**:
+Defines variables propias de tu proyecto (como project_id y network_name) con valores por defecto (default). Esto centraliza los valores que podrías cambiar en el futuro sin tener que buscar dentro de todo el código.
+
+**Paso 2)** Pasar esas variables al módulo **(main.tf)**:
+Dentro del bloque module "test-vpc-module", conectas los argumentos que espera el módulo con tus variables (var.project_id, var.network_name) y ajustas la región (REGION) de cada subred.
 
 
 
