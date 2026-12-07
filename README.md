@@ -23,6 +23,6 @@
 | **02** | [IaC with Terraform GSP750](./case-02-PT-MCP-VS-Code/) | Create, modify, provisioning & destroy infraestructure |
 | **03** | [Interact with Terraform Modules GSP751](./Interact-with-Terraform-Modules-GSP751/) | Interact with Modules  |
 | **04** | [Manage Terraform State  GSP752](./Interact-with-Terraform-Modules-GSP751/) | Import infra existente y gestionar backends Cloud Storage  |
-| **05** | [Build Infra GCP Challenge GSP345](./Interact-with-Terraform-Modules-GSP751/) | Build Infra with Terraform on GCP Challenge Lab  |
+| **05** | [Build Infra GCP Challenge GSP345](./Build-Infra-GCP-Challenge-GSP345/) | Build Infra with Terraform on GCP Challenge Lab  |
 
 
