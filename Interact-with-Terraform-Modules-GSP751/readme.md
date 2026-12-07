@@ -119,14 +119,11 @@ El flujo tiene dos partes conectadas:
 
 **Paso 1)** Crear variables en tu configuración raíz **(variables.tf)**:
 
-Defines variables propias de tu proyecto (**cproject_id** y **network_name**) con valores por defecto (default). Esto centraliza los valores que podrías cambiar en el futuro sin tener que buscar dentro de todo el código del **main.tf**.
+Defines variables en **(variables.tf)**, ej (**cproject_id** y **network_name**). Para luego llamarlas desde el module **"test-vpc-module"** en **main.tf**.
 
 **Paso 2)** Pasar esas variables al módulo **(main.tf)**:
 
 Dentro del bloque module **"test-vpc-module"**, conectas los argumentos que espera el módulo con tus variables desde el **(variables.tf)** (var.project_id, var.network_name) y ajustas la región **(REGION)** de cada subred.
-
-
-
 
 Using input variables with modules is very similar to how you use variables in any Terraform configuration. A common pattern is to identify which module input variables you might want to change in the future, and then create matching variables in your configuration's **variables.tf** file with sensible default values. Those variables can then be passed to the module block as arguments.
 
