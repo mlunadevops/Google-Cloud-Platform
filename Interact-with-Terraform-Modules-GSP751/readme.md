@@ -180,6 +180,10 @@ rm -rd terraform-google-network -f
 
 ## Task 3.9: Task 2. Build a module:
 
+Terraform treats any local directory referenced in the source argument of a module block as a module. A typical file structure for a new module is
+
+![Estructura Proyecto](images/01estructuraproyecto.png)
+
 ```text
 terraform destroy
 ```
