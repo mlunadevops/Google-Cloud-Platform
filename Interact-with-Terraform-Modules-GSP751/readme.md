@@ -108,7 +108,12 @@ Con el comado tree de linux podemos ver la estructura del proyecto:
 
 module **"test-vpc-module"** defines a **Virtual Private Cloud (VPC)**, which provides networking services for the rest of your infrastructure.
 
-**Task 3.5:**  Define **root input** variables.
+**Task 3.5:**  Define **root input** variables:
+
+
+
+
+
 
 Using input variables with modules is very similar to how you use variables in any Terraform configuration. A common pattern is to identify which module input variables you might want to change in the future, and then create matching variables in your configuration's **variables.tf** file with sensible default values. Those variables can then be passed to the module block as arguments.
 
