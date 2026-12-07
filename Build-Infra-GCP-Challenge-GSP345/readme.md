@@ -1,6 +1,6 @@
 # TECHNICAL LOG & AUTOMATION ENGINEERING GUIDE
 
-## Interact with Terraform Modules GSP751
+## Interact with Terraform Modules GSP345
 **CCNP Miguelangel Luna**
 
 ---
