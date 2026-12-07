@@ -122,7 +122,7 @@ El flujo tiene dos partes conectadas:
 Defines variables propias de tu proyecto (como project_id y network_name) con valores por defecto (default). Esto centraliza los valores que podrías cambiar en el futuro sin tener que buscar dentro de todo el código.
 
 **Paso 2)** Pasar esas variables al módulo **(main.tf)**:
-Dentro del bloque module "test-vpc-module", conectas los argumentos que espera el módulo con tus variables (var.project_id, var.network_name) y ajustas la región (REGION) de cada subred.
+Dentro del bloque module **"test-vpc-module"**, conectas los argumentos que espera el módulo con tus variables (var.project_id, var.network_name) y ajustas la región (REGION) de cada subred.
 
 
 
