@@ -204,3 +204,13 @@ mkdir -p modules/gcs-static-website-bucket
 cd modules/gcs-static-website-bucket
 touch website.tf variables.tf outputs.tf
 ```
+
+**Paso 3.9.3)** Inside the gcs-static-website-bucket directory, run the following command to create a file called README.md with the following content:
+
+```text
+tee -a README.md <<EOF
+# GCS static website bucket
+
+This module provisions Cloud Storage buckets configured for static website hosting.
+EOF
+```
