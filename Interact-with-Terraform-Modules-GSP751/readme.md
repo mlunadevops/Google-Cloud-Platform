@@ -185,7 +185,9 @@ Terraform treats any local directory referenced in the source argument of a modu
 ![Estructura Proyecto](images/01estructuraproyecto.png)
 
 ```text
-terraform destroy
+cd ~
+touch main.tf
+mkdir -p modules/gcs-static-website-bucket
 ```
 
 
