@@ -129,7 +129,7 @@ Defines variables dentro del archivo **(variables.tf)** para , las cuales seran:
 
 Para luego llamarlas desde el module **"test-vpc-module"** en **main.tf** en el siguiente paso.
 
-**Paso 2)** Pasar esas variables al módulo **(main.tf)**:
+**Paso 2)** Pasar esas variables al módulo **"test-vpc-module"** desde el **(main.tf)**:
 
 Dentro del module **"test-vpc-module"**, se cargan las variables desde **(variables.tf)** (**var.project_id**,**var.network_name**) al **main.tf**.
 
