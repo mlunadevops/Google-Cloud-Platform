@@ -192,4 +192,15 @@ touch main.tf
 mkdir -p modules/gcs-static-website-bucket
 ```
 
+**Paso 3.9.2)** Navigate to the module directory and run the following commands to create three empty files:
 
+**website.tf**
+
+**variables.tf**
+
+**outputs.tf**
+
+```text
+cd modules/gcs-static-website-bucket
+touch website.tf variables.tf outputs.tf
+```
