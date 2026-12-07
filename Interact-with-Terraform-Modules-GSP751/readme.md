@@ -133,10 +133,6 @@ Para luego llamarlas desde el module **"test-vpc-module"** en **main.tf** en el 
 
 Dentro del module **"test-vpc-module"**, se cargan las variables desde **(variables.tf)** (**var.project_id**,**var.network_name**) al **main.tf**.
 
-In the Cloud Shell Editor, still in the same directory, navigate to variables.tf.
-
-Update the project_id variable to set the default value to your Project ID:
-
 ![Estructura Proyecto](images/04variablesentf.png)
 
 
