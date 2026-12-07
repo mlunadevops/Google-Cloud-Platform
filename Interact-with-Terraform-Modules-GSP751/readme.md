@@ -98,8 +98,12 @@ git checkout tags/v6.0.1 -b v6.0.1
 Con el comado tree de linux podemos ver la estructura del proyecto:
 
 
+**Task 3.3:** Estructura del proyecto:
 
-**Task 3.3:**
+
+![Estructura Proyecto](images/01estructuraproyecto.png)
+
+
 
 
 
