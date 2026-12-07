@@ -97,15 +97,17 @@ git checkout tags/v6.0.1 -b v6.0.1
 ```
 Con el comado tree de linux podemos ver la estructura del proyecto:
 
-**Task 3.3:** Estructura del proyecto:
-
-In the Editor, navigate to **terraform-google-network/examples/simple_project**, and open the **main.tf** file usin cat**.
+**Task 3.3:** Estructura del proyecto, con el comando **tree** de linux:
 
 ![Estructura Proyecto](images/01estructuraproyecto.png)
 
-module **"test-vpc-module"** defines a **Virtual Private Cloud (VPC)**, which provides networking services for the rest of your infrastructure.
+**Task 3.4:** In the Editor, navigate to **terraform-google-network/examples/simple_project**, and open the **main.tf** file usin **cat**.
 
 ![Estructura Proyecto](images/02maintf.png)
+
+
+module **"test-vpc-module"** defines a **Virtual Private Cloud (VPC)**, which provides networking services for the rest of your infrastructure.
+
 
 
 
