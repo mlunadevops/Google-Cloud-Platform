@@ -207,6 +207,14 @@ touch website.tf variables.tf outputs.tf
 
 **Paso 3.9.3)** Inside the gcs-static-website-bucket directory, run the following command to create a file called README.md with the following content:
 
+Para ademas de crear un archivo insertar informacion dentro del archivo usar el siguiente comando:
+
+```text
+tee -a ARCHIVO.MDF <<EOF
+CONTENIDO
+EOF
+```
+
 ```text
 tee -a README.md <<EOF
 # GCS static website bucket
