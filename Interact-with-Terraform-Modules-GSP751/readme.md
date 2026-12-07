@@ -217,6 +217,14 @@ EOF
 
 **Paso 3.9.4)** Create another file called LICENSE with the following content:
 
+Para ademas de crear un archivo insertar informacion dentro del archivo usar el siguiente comando:
+
+```text
+tee -a ARCHIVO.MDF <<EOF
+CONTENIDO
+EOF
+```
+
 ```text
 tee -a LICENSE <<EOF
 Licensed under the Apache License, Version 2.0 (the "License");
