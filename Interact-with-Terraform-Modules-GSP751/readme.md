@@ -123,9 +123,7 @@ Defines variables en **(variables.tf)**, ej (**cproject_id** y **network_name**)
 
 **Paso 2)** Pasar esas variables al módulo **(main.tf)**:
 
-Dentro del module **"test-vpc-module"**, se cargan las variables el **(variables.tf)** (var.project_id, var.network_name) al **main.tf**.
-
-Using input variables with modules is very similar to how you use variables in any Terraform configuration. A common pattern is to identify which module input variables you might want to change in the future, and then create matching variables in your configuration's **variables.tf** file with sensible default values. Those variables can then be passed to the module block as arguments.
+Dentro del module **"test-vpc-module"**, se cargan las variables desde **(variables.tf)** (var.project_id, var.network_name) al **main.tf**.
 
 In the Cloud Shell Editor, still in the same directory, navigate to variables.tf.
 
