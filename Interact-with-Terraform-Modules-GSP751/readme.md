@@ -105,7 +105,7 @@ In the Editor, navigate to **terraform-google-network/examples/simple_project**,
 
 module **"test-vpc-module"** defines a **Virtual Private Cloud (VPC)**, which provides networking services for the rest of your infrastructure.
 
-
+![Estructura Proyecto](images/02maintf.png)
 
 
 
