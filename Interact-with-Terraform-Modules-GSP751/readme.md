@@ -117,9 +117,14 @@ En concreto, el módulo **terraform-google-modules/network/google (llamado test-
 **¿Qué se quiere lograr exactamente?**
 El flujo tiene dos partes conectadas:
 
-**Paso 1)** Crear variables en tu configuración raíz **(variables.tf)**:
+**Paso 3.5.1)** Crear variables en tu configuración raíz **(variables.tf)**:
 
-Defines variables en **(variables.tf)**, ej (**var.project_id** y **var.network_name**). Para luego llamarlas desde el module **"test-vpc-module"** en **main.tf**.
+Defines variables dentro del archivo **(variables.tf)** para , las cuales seran:
+
+**project_id:** Variable del nombre del proyecto.
+**network_name:**. Variable del nombre de red.
+
+luego llamarlas desde el module **"test-vpc-module"** en **main.tf**
 
 **Paso 2)** Pasar esas variables al módulo **(main.tf)**:
 
