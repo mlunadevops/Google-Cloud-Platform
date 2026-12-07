@@ -177,3 +177,11 @@ terraform destroy
 cd ~
 rm -rd terraform-google-network -f
 ```
+
+## Task 3.9: Task 2. Build a module:
+
+```text
+terraform destroy
+```
+
+
