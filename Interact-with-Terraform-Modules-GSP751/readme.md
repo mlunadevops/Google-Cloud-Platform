@@ -184,6 +184,8 @@ Terraform treats any local directory referenced in the source argument of a modu
 
 ![Estructura Proyecto](images/01estructuraproyecto.png)
 
+**Paso 3.9.1)** Create the directory for your new module:
+
 ```text
 cd ~
 touch main.tf
