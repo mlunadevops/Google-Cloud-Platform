@@ -123,7 +123,7 @@ Defines variables en **(variables.tf)**, ej (**cproject_id** y **network_name**)
 
 **Paso 2)** Pasar esas variables al módulo **(main.tf)**:
 
-Dentro del module **"test-vpc-module"**, se cargan las variables desde **(variables.tf)** (var.project_id, var.network_name) al **main.tf**.
+Dentro del module **"test-vpc-module"**, se cargan las variables desde **(variables.tf)** (**var.project_id**,**var.network_name**) al **main.tf**.
 
 In the Cloud Shell Editor, still in the same directory, navigate to variables.tf.
 
