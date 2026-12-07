@@ -112,7 +112,7 @@ module **"test-vpc-module"** defines a **Virtual Private Cloud (VPC)**, which pr
 
 Lo que se busca en esta seccion, es parametrizar un módulo de Terraform dentro del **main.tf** especificamente el module **"test-vpc-module"** para que sea **reutilizable y flexible en lugar de escribir valores fijos ("hardcodeados")** directamente dentro de la configuración principal del **main.tf**.
 
-En concreto, el módulo **terraform-google-modules/network/google (llamado test-vpc-module en main.tf)** es una **"plantilla"** hecha por la comunidad Google para crear una red **VPC y sus subredes**, este modulo se encuentra en **main.tf**. Para que funcione, se debe pasar variables (project_id, network_name y subnets), estas variables se colocan en el archivo **(variables.tf)** y de la cual desde el  module **"test-vpc-module"** dentro del **main.tf**.
+En concreto, el módulo **terraform-google-modules/network/google (llamado test-vpc-module en main.tf)** es una **"plantilla"** hecha por la comunidad Google para crear una red **VPC y sus subredes**, este modulo se encuentra en **main.tf**. Para que funcione, se debe pasar variables (project_id, network_name y subnets), estas variables se colocan en el archivo **(variables.tf)** y se leeran  module **"test-vpc-module"** dentro del **main.tf**.
 
 **¿Qué se quiere lograr exactamente?**
 El flujo tiene dos partes conectadas:
