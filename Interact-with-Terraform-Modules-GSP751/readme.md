@@ -100,6 +100,7 @@ Con el comado tree de linux podemos ver la estructura del proyecto:
 
 **Task 3.3:** Estructura del proyecto:
 
+In the Editor, navigate to **terraform-google-network/examples/simple_project**, and open the **main.tf** file
 
 ![Estructura Proyecto](images/01estructuraproyecto.png)
 
