@@ -108,7 +108,7 @@ Con el comado tree de linux podemos ver la estructura del proyecto:
 
 module **"test-vpc-module"** defines a **Virtual Private Cloud (VPC)**, which provides networking services for the rest of your infrastructure.
 
-**Task 3.5:**  Define **root input** variables:
+## **Task 3.5:**  Define **root input** variables:
 
 Lo que se busca en esta seccion, es parametrizar un módulo de Terraform dentro del **main.tf** especificamente el module **"test-vpc-module"** para que sea **reutilizable y flexible en lugar de escribir valores fijos ("hardcodeados")** directamente dentro de la configuración principal del **main.tf**.
 
@@ -134,6 +134,16 @@ Para luego llamarlas desde el module **"test-vpc-module"** en **main.tf** en el 
 Dentro del module **"test-vpc-module"**, se cargan las variables desde **(variables.tf)** (**var.project_id**,**var.network_name**) al **main.tf**.
 
 ![Estructura Proyecto](images/04variablesentf.png)
+
+Define root output values:
+
+
+Modules also have output values, which are defined within the module with the output keyword. You can access them by referring to module.<MODULE NAME>.<OUTPUT NAME>. Like input variables, module outputs are listed under the outputs tab in the Terraform Registry.
+
+Module outputs are usually either passed to other parts of your configuration or defined as outputs in your root module. This lab includes examples of both.
+
+Navigate to the outputs.tf file inside of your configuration's directory. Verify that the file contains the following:
+
 
 
 ```text
